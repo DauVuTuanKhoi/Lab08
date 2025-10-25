@@ -1,0 +1,15 @@
+<?php include("header.inc"); ?>
+
+
+<form method="post" action="process.php" style="background:#fff; padding:40px 50px; border-radius:15px; box-shadow:0 10px 25px rgba(0,0,0,0.2); max-width:400px; margin:auto;">
+    <label for="username" style="display:block; margin-bottom:5px; font-weight:bold; color:#555;">Username:</label>
+    <input type="text" name="username" required style="width:100%; padding:12px 15px; margin-bottom:20px; border:1px solid #ccc; border-radius:8px;"><br>
+
+    <label for="password" style="display:block; margin-bottom:5px; font-weight:bold; color:#555;">Password:</label>
+    <input type="password" name="password" required style="width:100%; padding:12px 15px; margin-bottom:20px; border:1px solid #ccc; border-radius:8px;"><br>
+
+    <input type="hidden" name="token" value="abc123">
+    <input type="submit" value="Login" style="width:100%; padding:12px; background:#667eea; border:none; border-radius:8px; color:#fff; font-size:16px; cursor:pointer;">
+</form>
+
+<?php include("footer.inc"); ?>
